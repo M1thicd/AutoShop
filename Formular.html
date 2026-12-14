@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formular de înscriere la Test drive</title>
+    <style>
+        body {
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #222;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            padding: 15px 10px;
+            border-bottom: 1px solid #ddd;
+            background-color: #f9f9f9;
+        }
+
+        .navbar button {
+            width: 150px;
+            padding: 10px;
+            background-color: #fff;
+            border: 1px solid #333;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .navbar button:hover {
+            background-color: #333;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .form-box {
+            background-color: #f7f7f7;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .form-box h2 {
+            text-align: center;
+            margin-top: 0;
+            font-size: 26px;
+        }
+
+        .camp {
+            margin-bottom: 15px;
+        }
+
+        .camp label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .camp input[type="text"],
+        .camp input[type="email"],
+        .camp input[type="tel"],
+        .camp input[type="date"],
+        .camp textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-family: inherit;
+            font-size: 15px;
+            background-color: #fff;
+        }
+
+        fieldset {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 15px;
+            background-color: #fff;
+        }
+
+        legend {
+            font-weight: bold;
+            padding: 0 5px;
+        }
+
+        .optiune-grup {
+            margin-bottom: 6px;
+        }
+
+        .optiune-grup:last-child {
+            margin-bottom: 0;
+        }
+
+        .butoane-form {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .btn-submit {
+            flex: 1;
+            padding: 12px;
+            background-color: red;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn-submit:hover {
+            background-color: #cc0000;
+        }
+
+        .btn-reset {
+            flex: 1;
+            padding: 12px;
+            background-color: transparent;
+            color: #333;
+            border: 1px solid #333;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn-reset:hover {
+            background-color: #333;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="Despre noi.html"><button>Despre Noi</button></a>
+        <a href="Oferte speciale.html"><button>Oferte speciale</button></a>
+        <a href="parcareauto.html"><button>Înapoi</button></a>
+    </div>
+
+    <div class="container">
+        <div class="form-box">
+            <h2>Test drive</h2>
+
+            <form action="#" method="post">
+                <div class="camp">
+                    <label for="nume">Nume și prenume:</label>
+                    <input type="text" id="nume" name="nume" required>
+                </div>
+
+                <div class="camp">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="camp">
+                    <label for="telefon">Număr de telefon:</label>
+                    <input type="tel" id="telefon" name="telefon">
+                </div>
+
+                <div class="camp">
+                    <label for="nastere">Data nașterii:</label>
+                    <input type="date" id="nastere" name="nastere">
+                </div>
+
+                <div class="camp">
+                    <label for="inscriere">Data înscrierii:</label>
+                    <input type="date" id="inscriere" name="inscriere">
+                </div>
+
+                <fieldset>
+                    <legend>Gen</legend>
+                    <div class="optiune-grup">
+                        <input type="radio" id="masculin" name="gen" value="Masculin">
+                        <label for="masculin">Masculin</label>
+                    </div>
+                    <div class="optiune-grup">
+                        <input type="radio" id="feminin" name="gen" value="Feminin">
+                        <label for="feminin">Feminin</label>
+                    </div>
+                    <div class="optiune-grup">
+                        <input type="radio" id="altul" name="gen" value="Altul">
+                        <label for="altul">Altul</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Domenii</legend>
+                    <div class="optiune-grup">
+                        <input type="checkbox" id="proprietar" name="domenii" value="Proprietar">
+                        <label for="proprietar">Proprietar</label>
+                    </div>
+                    <div class="optiune-grup">
+                        <input type="checkbox" id="vanzator" name="domenii" value="Vânzător">
+                        <label for="vanzator">Vânzător</label>
+                    </div>
+                    <div class="optiune-grup">
+                        <input type="checkbox" id="fizica" name="domenii" value="Persoană fizică">
+                        <label for="fizica">Persoană fizică</label>
+                    </div>
+                    <div class="optiune-grup">
+                        <input type="checkbox" id="juridica" name="domenii" value="Persoană juridică">
+                        <label for="juridica">Persoană juridică</label>
+                    </div>
+                </fieldset>
+
+                <div class="camp">
+                    <label for="model">Modelul mașinii:</label>
+                    <textarea id="model" name="model" rows="4" cols="30"></textarea>
+                </div>
+
+                <div class="butoane-form">
+                    <input type="submit" value="Trimite" class="btn-submit">
+                    <input type="reset" value="Resetează" class="btn-reset">
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

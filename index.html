@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vânzări auto online în Chișinău</title>
+    <style>
+
+        body {
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #222;
+            background-color: #ffffff;
+        }
+
+      
+        .top-contact {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 50px;
+            font-size: 14px;
+            background-color: #f9f9f9;
+        }
+
+        .top-contact div {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* Meniu navigație */
+        .navbar {
+            text-align: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .navbar button {
+            width: 150px;
+            padding: 10px;
+            margin: 0 5px;
+            background-color: #fff;
+            border: 1px solid #333;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .navbar button:hover {
+            background-color: #333;
+            color: #fff;
+        }
+
+    
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            gap: 40px;
+        }
+
+        .hero-text h1 {
+            font-size: 50px;
+            text-transform: uppercase;
+            margin: 0 0 15px 0;
+            line-height: 1.1;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            text-transform: uppercase;
+            color: #555;
+            margin: 0;
+        }
+
+        .hero img {
+    width: 450px;
+    height: 320px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+        /* Secțiunea Top 5 */
+        .top-list {
+            max-width: 500px;
+            margin: 60px auto;
+            padding: 25px 40px;
+            background-color: #f7f7f7;
+            border-radius: 10px;
+        }
+
+        .top-list h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .top-list ol {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .top-list ul {
+            font-size: 15px;
+            font-weight: normal;
+            color: #444;
+            margin-bottom: 15px;
+        }
+
+        /* Catalogul de mașini */
+        .catalog-section {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+
+        .catalog-title {
+            font-size: 32px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        .cars-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .car-card {
+            background-color: #f7f7f7;
+            width: 380px;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .car-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; 
+    border-radius: 8px;
+}
+
+        .car-card h3 {
+            margin: 15px 0 10px 0;
+            font-size: 22px;
+        }
+
+        .price {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .price span {
+            color: red;
+            font-weight: bold;
+        }
+
+        .btn-details {
+            width: 100%;
+            padding: 10px;
+            color: red;
+            border: 1px solid red;
+            background: transparent;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn-details:hover {
+            background-color: red;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Contact sus -->
+    <div class="top-contact">
+        <div>
+            <img src="posta-removebg-preview.png" width="20" alt="Email">
+            <span>maximplesca8@gmail.com</span>
+        </div>
+        <div>
+            <img src="telefon-removebg-preview.png" width="22" alt="Telefon">
+            <span>068737374</span>
+        </div>
+    </div>
+
+    <!-- Meniu -->
+    <div class="navbar">
+        <a href="Despre noi.html"><button>Despre noi</button></a>
+        <a href="Oferte speciale.html"><button>Oferte speciale</button></a>
+        <a href="Formular.html"><button>Test drive</button></a>
+    </div>
+
+    <!-- Banner principal -->
+    <div class="hero">
+        <div class="hero-text">
+            <h1>Vânzări auto online<br>în Chișinău</h1>
+            <p>Oferim mașini de vânzare la prețuri accesibile în Chișinău</p>
+        </div>
+        <img src="parcare.webp" alt="Parcare auto">
+    </div>
+
+    <!-- Top 5 -->
+    <div class="top-list">
+        <h2>Top 5 Vizualizări Mașini (2026)</h2>
+        <ol>
+            <li>
+                Audi Q5
+                <ul>
+                    <li>Categorie: SUV Compact</li>
+                    <li>Vizualizări: 1.200.000</li>
+                </ul>
+            </li>
+            <li>
+                Audi Q7
+                <ul>
+                    <li>Categorie: SUV Mare</li>
+                    <li>Vizualizări: 1.000.000</li>
+                </ul>
+            </li>
+            <li>
+                BMW X5
+                <ul>
+                    <li>Categorie: SUV Luxury</li>
+                    <li>Vizualizări: 980.000</li>
+                </ul>
+            </li>
+            <li>
+                Tesla Model S
+                <ul>
+                    <li>Categorie: Electric</li>
+                    <li>Vizualizări: 950.000</li>
+                </ul>
+            </li>
+            <li>
+                Toyota Camry
+                <ul>
+                    <li>Categorie: Sedan</li>
+                    <li>Vizualizări: 890.000</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+    <!-- Catalog -->
+    <div class="catalog-section">
+        <h2 class="catalog-title">Catalogul de mașini în stoc</h2>
+
+        <div class="cars-grid">
+            <!-- Mașina 1 -->
+            <div class="car-card">
+                <img src="q7.jpg" alt="Audi Q7">
+                <h3>Audi Q7</h3>
+                <p class="price">de la <span>26.499€</span></p>
+                <a href="q7.html"><button class="btn-details">Detalii</button></a>
+            </div>
+
+            <!-- Mașina 2 -->
+            <div class="car-card">
+                <img src="q5.jpg" alt="Audi Q5">
+                <h3>Audi Q5</h3>
+                <p class="price">de la <span>25.999€</span></p>
+                <a href="q5.html"><button class="btn-details">Detalii</button></a>
+            </div>
+
+            <!-- Mașina 3 -->
+            <div class="car-card">
+                <img src="x5.jpg" alt="BMW X5">
+                <h3>BMW X5 Q05</h3>
+                <p class="price">de la <span>39.999€</span></p>
+                <a href="x5.html"><button class="btn-details">Detalii</button></a>
+            </div>
+
+            <!-- Mașina 4 -->
+            <div class="car-card">
+                <img src="model-s.jpg" alt="Tesla Model S">
+                <h3>Tesla Model S</h3>
+                <p class="price">de la <span>20.999€</span></p>
+                <a href="model-s.html"><button class="btn-details">Detalii</button></a>
+            </div>
+
+            <!-- Mașina 5 -->
+            <div class="car-card">
+                <img src="camry.jpg" alt="Toyota Camry">
+                <h3>Toyota Camry XV70</h3>
+                <p class="price">de la <span>28.499€</span></p>
+                <a href="camry.html"><button class="btn-details">Detalii</button></a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

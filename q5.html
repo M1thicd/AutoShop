@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalii Audi Q5</title>
+    <style>
+        body {
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+            margin: 0;
+            padding: 30px 20px;
+            background-color: #ffffff;
+            color: #222;
+        }
+        .detalii-container {
+            max-width: 650px;
+            margin: 0 auto;
+            background-color: #f7f7f7;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .detalii-container h2 {
+            font-size: 30px;
+            margin: 0 0 20px 0;
+        }
+        .detalii-container img {
+            width: 100%;
+            max-width: 500px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .pret {
+            font-size: 20px;
+            margin: 20px 0;
+        }
+        .pret span {
+            color: red;
+            font-weight: bold;
+        }
+        .sectiune {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .sectiune h3 {
+            margin-top: 0;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 8px;
+            font-size: 18px;
+        }
+        .sectiune ul {
+            margin: 0;
+            padding-left: 20px;
+            line-height: 1.6;
+        }
+        .lista-rate > li {
+            margin-bottom: 15px;
+        }
+        .lista-rate > li:last-child {
+            margin-bottom: 0;
+        }
+        .sectiune p {
+            margin: 0;
+            line-height: 1.6;
+            color: #444;
+        }
+.grup-butoane {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+        .btn-actiune {
+            width: 170px;
+            padding: 12px;
+            color: red;
+            border: 1px solid red;
+            background: transparent;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+        .btn-actiune:hover {
+            background-color: red;
+            color: #ffffff;
+        }
+        .btn-principal {
+            background-color: red;
+            color: #ffffff;
+        }
+        .btn-principal:hover {
+            background-color: #cc0000;
+        }
+    </style>
+</head>
+<body>
+    <div class="detalii-container">
+        <h2>Audi Q5</h2>
+        <img src="q5.jpg" alt="Audi Q5">
+        <p class="pret"><b>Preț integral:</b> de la <span>21.999 €</span></p>
+
+        <div class="sectiune">
+            <h3>Informații tehnice:</h3>
+            <ul>
+                <li><b>Motorizare:</b> 2.0 TDI / 2.0 TFSI (Mild-Hybrid)</li>
+                <li><b>Putere:</b> 204 CP</li>
+                <li><b>Transmisie:</b> Automată S tronic (7 trepte)</li>
+                <li><b>Tracțiune:</b> Integrală (quattro)</li>
+                <li><b>Capacitate:</b> 5 locuri</li>
+                <li><b>Consum mediu:</b> ~5.8 - 6.5 L / 100 km</li>
+            </ul>
+        </div>
+
+        <div class="sectiune">
+            <h3>Opțiuni Cumpărare în Rate:</h3>
+            <ul class="lista-rate">
+                <li>
+                    <b>Opțiunea 1 (24 Luni):</b>
+                    <ul>
+                        <li><b>Prima rată (30%):</b> 6.600 €</li>
+                        <li><b>Perioadă:</b> 24 luni</li>
+                        <li><b>Achitare lunară:</b> ~690 € / lună</li>
+                        <li><b>Dobândă:</b> 7.5% pe an</li>
+                    </ul>
+                </li>
+                <li>
+                    <b>Opțiunea 2 (36 Luni):</b>
+                    <ul>
+                        <li><b>Prima rată (20%):</b> 4.400 €</li>
+                        <li><b>Perioadă:</b> 36 luni</li>
+                        <li><b>Achitare lunară:</b> ~530 € / lună</li>
+                        <li><b>Dobândă:</b> 8.9% pe an</li>
+                    </ul>
+                </li>
+                <li>
+                    <b>Opțiunea 3 (60 Luni):</b>
+                    <ul>
+                        <li><b>Prima rată (10%):</b> 2.200 €</li>
+                        <li><b>Perioadă:</b> 60 luni</li>
+                        <li><b>Achitare lunară:</b> ~380 € / lună</li>
+                        <li><b>Dobândă:</b> 9.9% pe an</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="sectiune">
+            <h3>Descriere:</h3>
+            
+            <p>Audi Q5 este un SUV premium dinamic și versatil, ideal pentru oraș și drumuri lungi. Combină un interior rafinat cu performanțe remarcabile ale sistemului de tracțiune quattro.</p>
+        <div class="grup-butoane">
+            <a href="parcareauto.html"><button class="btn-actiune">Înapoi</button></a>
+            <a href="Formular.html"><button class="btn-actiune">Test drive</button></a>
+            <a href="Online q5.html"><button class="btn-actiune btn-principal">Cumpără online</button></a>
+        </div>
+</body>
+</html>
